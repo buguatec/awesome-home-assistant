@@ -684,6 +684,7 @@ _Helpers, daemons, and developer tools that sit alongside Home Assistant rather 
 - [Home Assistant Config Helper for VSCode](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant) - Visual Studio Code Extension that provides auto-completion, config validation and snippets when editing your configuration.
 - [Home Assistant Taskbar Menu](https://github.com/PiotrMachowski/Home-Assistant-Taskbar-Menu) - A client for Windows that can display Lovelace views, control entities and show persistent notifications (345★).
 - [HA Desktop Widget](https://github.com/Robertg761/HA-Desktop-Widget) - Desktop app and widget for Windows, macOS and Linux to control entities, watch cameras, view sensors and pin tiles to the desktop (107★).
+- [onnx-wakeword](https://github.com/voicute/onnx-wakeword) - Fully offline wake word and keyword-spotting engine that exposes custom multi-language models over the Wyoming protocol; the same standard ONNX/TFLite models run on ESP32-S3, Android and in the browser (100★).
 
 ## Online Resources
 
